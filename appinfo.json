@@ -1,0 +1,18 @@
+{
+  "id": "com.squigglylabs.screens",
+  "version": "1.0.0",
+  "vendor": "Squiggly Labs",
+  "type": "web",
+  "main": "index.html",
+  "title": "Screens",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#0A0F1A",
+  "splashBackground": "#0A0F1A",
+  "resolution": "1920x1080",
+  "requiredMemory": 256,
+  "allowVideoCapture": false,
+  "allowAudioCapture": false,
+  "transparent": false,
+  "disableBackHistoryAPI": false
+}
