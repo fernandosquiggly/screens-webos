@@ -62,23 +62,25 @@ export function PairingScreen({ onPaired }: Props) {
       background: '#0A0F1A', color: '#E2E8F0',
       gap: 0,
     }}>
-      {/* Logo */}
-      <div style={{
-        width: 96, height: 96, borderRadius: 24,
-        background: 'rgba(79,195,247,0.08)',
-        border: '1.5px solid rgba(79,195,247,0.25)',
-        display: 'flex', alignItems: 'center', justifyContent: 'center',
-        marginBottom: 32,
-      }}>
-        <svg width="48" height="48" viewBox="0 0 32 32" fill="none">
-          <rect x="2" y="5" width="28" height="18" rx="2" stroke="#4FC3F7" strokeWidth="2.5"/>
-          <line x1="16" y1="23" x2="16" y2="27" stroke="#4FC3F7" strokeWidth="2.5" strokeLinecap="round"/>
-          <line x1="11" y1="27" x2="21" y2="27" stroke="#4FC3F7" strokeWidth="2.5" strokeLinecap="round"/>
-        </svg>
+      {/* Logo + title inline */}
+      <div style={{ display: 'flex', alignItems: 'center', gap: 20, marginBottom: 48 }}>
+        <div style={{
+          width: 72, height: 72, borderRadius: 18,
+          background: 'rgba(79,195,247,0.08)',
+          border: '1.5px solid rgba(79,195,247,0.25)',
+          display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0,
+        }}>
+          <svg width="36" height="36" viewBox="0 0 32 32" fill="none">
+            <rect x="2" y="5" width="28" height="18" rx="2" stroke="#4FC3F7" strokeWidth="2.5"/>
+            <line x1="16" y1="23" x2="16" y2="27" stroke="#4FC3F7" strokeWidth="2.5" strokeLinecap="round"/>
+            <line x1="11" y1="27" x2="21" y2="27" stroke="#4FC3F7" strokeWidth="2.5" strokeLinecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 style={{ fontSize: 42, fontWeight: 700, lineHeight: 1 }}>Screens</h1>
+          <p style={{ fontSize: 20, color: '#64748B', marginTop: 4 }}>Cartelería digital</p>
+        </div>
       </div>
-
-      <h1 style={{ fontSize: 48, fontWeight: 700, marginBottom: 8 }}>Screens</h1>
-      <p style={{ fontSize: 24, color: '#64748B', marginBottom: 64 }}>Cartelería digital</p>
 
       {error ? (
         <div style={{ fontSize: 22, color: '#EF5350', textAlign: 'center' }}>
